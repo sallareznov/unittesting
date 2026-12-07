@@ -44,6 +44,8 @@ Certains bugs se voient en cliquant dans l'application, d'autres seulement avec 
 
 ## Le rendu
 
+Ce projet est à rendre au plus tard pour le <ins>__20 Décembre à 23H59__</ins>.
+
 Vous rendez **votre propre dépôt GitHub**, pas ce dépôt-ci.
 
 1. Sur GitHub, créez un **dépôt vide** à votre nom.
