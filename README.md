@@ -41,3 +41,22 @@ Vous aurez besoin de :
 - **JaCoCo** (couverture) et **PIT** (tests de mutation), déjà configurés dans chaque `pom.xml`.
 
 Certains bugs se voient en cliquant dans l'application, d'autres seulement avec un test. Ne vous arrêtez pas quand l'application « a l'air de marcher » : arrêtez-vous quand tous les bugs annoncés sont prouvés et corrigés.
+
+## Le rendu
+
+Vous rendez **votre propre dépôt GitHub**, pas ce dépôt-ci.
+
+1. Sur GitHub, créez un **dépôt vide** à votre nom.
+2. Dans votre clone local, remplacez le dépôt d'origine par le vôtre :
+
+   ```
+   git remote remove origin
+   git remote add origin https://github.com/<votre-compte>/<votre-depot>.git
+   git remote -v                  # vérifiez que origin pointe bien vers votre dépôt
+   git push -u origin main
+   ```
+
+3. Travaillez normalement, puis poussez vos commits : `git push`.
+
+Votre historique est lu en même temps que votre code : gardez les commits `BUG: …` puis `FIX: …` de la méthode ci-dessus, un couple par bug, sans les fusionner.
+
